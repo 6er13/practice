@@ -1,0 +1,55 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "material": {
+          "certpath": "C:/Users/LENOVO/.ohos/config/openharmony/default_oh-calculator-master_9SEJQCY2ffCnQO62nAo_QZzkJcE8dkUIcY7NU9KX0jU=.cer",
+          "storePassword": "0000001B1BF82FD1C704640C605A40677615096125931BAC747284D7758D718B586542177AB7F6EAFB51D7",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B4572BA129840590D66E72B210D4EED1C0F9151BD5A2CD76F99515CAEBF4F029102A5B2BA05ECDB",
+          "profile": "C:/Users/LENOVO/.ohos/config/openharmony/default_oh-calculator-master_9SEJQCY2ffCnQO62nAo_QZzkJcE8dkUIcY7NU9KX0jU=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "C:/Users/LENOVO/.ohos/config/openharmony/default_oh-calculator-master_9SEJQCY2ffCnQO62nAo_QZzkJcE8dkUIcY7NU9KX0jU=.p12"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "compileSdkVersion": 12,
+        "compatibleSdkVersion": 12,
+        "runtimeOS": "OpenHarmony",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
